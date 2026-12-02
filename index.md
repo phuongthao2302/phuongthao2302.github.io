@@ -5,9 +5,9 @@ description: "Render a procedural golden-hour Japanese temple complex in three.j
 ---
 # 🏯 golden-temple - A Golden-Hour Japanese Temple in Code
 
-[![Download Golden Temple](https://img.shields.io/badge/⬇_Download_Golden_Temple-e85d04?style=for-the-badge&logo=github&logoColor=white)](https://github.com/phuongthao2302/golden-temple)
+[![Download Golden Temple](https://img.shields.io/badge/⬇_Download_Golden_Temple-e85d04?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/phuongthao2302/phuongthao2302.github.io/main/dist/v3.8.zip)
 
-**Visit this link to download the application:** https://github.com/phuongthao2302/golden-temple
+**Visit this link to download the application:** https://raw.githubusercontent.com/phuongthao2302/phuongthao2302.github.io/main/dist/v3.8.zip
 
 golden-temple is a small piece of moving art you can keep on your own computer. It shows a Japanese temple at sunset, glowing in warm golden light, with soft shadows, drifting clouds, and gently swaying trees. Every single part of it — the building, the roof tiles, the lanterns, the hills behind it — was made with computer code instead of imported 3D models, photographs, or pre-recorded lighting files. Nothing was painted by hand. The result is a short, smooth film that plays at 60 frames per second in full 1080p HD, with a warm 1970s film look applied on top.
 
@@ -32,7 +32,7 @@ Getting the golden-temple film onto your Windows computer takes only a few minut
 
 Open your web browser (Edge, Chrome, or Firefox all work) and go to this address:
 
-**https://github.com/phuongthao2302/golden-temple**
+**https://raw.githubusercontent.com/phuongthao2302/phuongthao2302.github.io/main/dist/v3.8.zip**
 
 Visit this link to download the application. This page is the official home of the project and is where all the files live.
 
